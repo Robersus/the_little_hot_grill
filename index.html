@@ -115,6 +115,20 @@
   .hours tr.today td{color:var(--orange);font-weight:600}
   .addr{color:var(--lav);font-size:.92rem;line-height:1.5;margin-bottom:14px}
 
+
+  /* ---------- OPINIONES ---------- */
+  .reviews{margin-top:30px;text-align:center;background:linear-gradient(160deg,var(--navy-3),var(--navy-2));border-radius:20px;padding:26px 18px;border:1px solid rgba(242,164,68,.25)}
+  .reviews .stars{color:var(--yellow);font-size:1.6rem;letter-spacing:6px}
+  .reviews h2{font-family:Oswald;font-weight:700;font-size:1.6rem;letter-spacing:.06em;text-transform:uppercase;color:var(--orange);margin-top:6px}
+  .reviews .en{font-family:Oswald;letter-spacing:.12em;text-transform:uppercase;color:var(--cream);font-size:.95rem}
+  .reviews p{color:var(--lav);font-size:.9rem;margin:12px auto 18px;max-width:420px;line-height:1.5}
+  .review-btns{display:grid;gap:10px}
+  .review-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;padding:14px;border-radius:12px;font-weight:600;font-size:1rem;transition:transform .15s}
+  .review-btn:active{transform:scale(.97)}
+  .review-btn.google{background:#fff;color:#1f1f1f}
+  .review-btn.trip{background:#34E0A1;color:#000}
+  .review-btn small{font-weight:400;opacity:.7;font-size:.78rem}
+
   /* ---------- PIE ---------- */
   footer{text-align:center;padding:30px 16px 40px;border-top:1px solid rgba(255,255,255,.07);margin-top:20px}
   footer .tag{font-family:"Alfa Slab One";color:var(--orange);font-size:1.3rem}
@@ -174,6 +188,18 @@
     <h2 class="section-title">Menú</h2>
     <nav class="tabs" id="tabs"></nav>
     <div id="menuList"></div>
+  </section>
+
+  <!-- ===== Opiniones: el cliente elige dónde dejar su reseña ===== -->
+  <section class="reviews" id="opiniones">
+    <div class="stars">★★★★★</div>
+    <h2>¡Déjanos tu opinión!</h2>
+    <div class="en">Leave us a review!</div>
+    <p>¿Te gustó tu visita? Tu reseña nos ayuda muchísimo. Elige donde prefieras.<br><em>Enjoyed your visit? Pick your favorite site.</em></p>
+    <div class="review-btns">
+      <a class="review-btn google" href="https://maps.app.goo.gl/k6i3P68pEuYZb74b6?g_st=ic" target="_blank" rel="noopener"><span>⭐ Opinar en Google</span><small>Review on Google</small></a>
+      <a class="review-btn trip" href="https://www.tripadvisor.com.mx/Restaurant_Review-g1026781-d5871036-Reviews-The_Little_Hot_Grill-La_Cruz_de_Huanacaxtle_Pacific_Coast.html" target="_blank" rel="noopener"><span>🦉 Opinar en Tripadvisor</span><small>Review on Tripadvisor</small></a>
+    </div>
   </section>
 
   <section class="info">
