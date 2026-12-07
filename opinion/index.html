@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Déjanos tu opinión · The Little Hot Grill</title>
+<meta name="theme-color" content="#121B45">
+<meta name="robots" content="noindex">
+<!--
+  REDIRECCIÓN DE OPINIONES
+  Para cambiar a dónde mandan los QR de las mesas (Tripadvisor, Google Maps, etc.),
+  cambia SOLO el link en estas dos líneas: REVIEW_URL y el meta refresh.
+-->
+<meta http-equiv="refresh" content="1;url=https://www.tripadvisor.com.mx/Restaurant_Review-g1026781-d5871036-Reviews-The_Little_Hot_Grill-La_Cruz_de_Huanacaxtle_Pacific_Coast.html">
+<link rel="icon" href="../assets/logo.jpg">
+<style>
+  body{margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;background:#121B45;color:#FBF6EE;font-family:system-ui,-apple-system,sans-serif;text-align:center;padding:24px;box-sizing:border-box}
+  img{width:180px;height:180px}
+  h1{margin:0;font-size:1.6rem;color:#E5602C;letter-spacing:.03em}
+  p{margin:0;color:#C5CAE9}
+  .stars{color:#F2A444;font-size:1.6rem;letter-spacing:6px}
+  a{margin-top:10px;background:#E5602C;color:#fff;text-decoration:none;font-weight:600;padding:14px 22px;border-radius:12px}
+</style>
+</head>
+<body>
+  <img src="../assets/logo.jpg" alt="The Little Hot Grill">
+  <div class="stars">★★★★★</div>
+  <h1>¡Gracias por tu visita!</h1>
+  <p>Thank you for visiting!</p>
+  <a id="go" href="#">Dejar opinión · Leave a review</a>
+<script>
+  const REVIEW_URL = "https://www.tripadvisor.com.mx/Restaurant_Review-g1026781-d5871036-Reviews-The_Little_Hot_Grill-La_Cruz_de_Huanacaxtle_Pacific_Coast.html";
+  document.getElementById("go").href = REVIEW_URL;
+  setTimeout(() => location.replace(REVIEW_URL), 800);
+</script>
+</body>
+</html>
